@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Bookmark CRUD</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <h1>Smart Bookmark Manager</h1>
+
+    <form id="bookmark-form" class="card">
+      <input type="hidden" id="bookmark-id" />
+
+      <label for="title">Title</label>
+      <input id="title" name="title" type="text" placeholder="e.g. OpenAI" required />
+
+      <label for="url">URL</label>
+      <input id="url" name="url" type="url" placeholder="https://example.com" required />
+
+      <div class="actions">
+        <button type="submit" id="save-btn">Add Bookmark</button>
+        <button type="button" id="cancel-btn" class="secondary" hidden>Cancel Edit</button>
+      </div>
+    </form>
+
+    <section class="card">
+      <h2>Bookmarks</h2>
+      <p id="status" class="status"></p>
+      <ul id="bookmark-list" class="bookmark-list"></ul>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
